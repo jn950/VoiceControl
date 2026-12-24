@@ -3,7 +3,7 @@
 独立离线语音控制终端（`com.mycar.voice`），基于 `sherpa-onnx` 离线语音识别模型与全局悬浮球，统一语音调度 **MyMusic（音乐）**、**高德车机导航** 与 **PITV（电视直播/点播）**。
 
 - **包名**：`com.mycar.voice`
-- **版本**：`0.2` (`versionCode 1`)
+- **版本**：`0.2` (`versionCode 2`)
 - **兼容范围**：Android 7.0+ (`minSdk 24` / `targetSdk 34`)
 - **支持架构**：`armeabi-v7a` / `arm64-v8a` / `x86_64`
 
