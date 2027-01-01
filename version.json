@@ -1,8 +1,8 @@
 {
   "versionCode": 4,
   "versionName": "0.4",
-  "changelog": "1. 支持默认导航/音乐/视频应用映射，可实时选择本机已安装应用\n2. 新增系统音量/静音/电话/本地报时/高德沿途搜等语音指令\n3. 优化设置页同体分页、左侧图标与状态实时反馈，新增检查更新",
-  "apk_arm64-v8a": "https://gh-proxy.org/https://github.com/jn950/VoiceControl/releases/download/v0.4/VoiceControl-v0.4-arm64-v8a-release.apk",
-  "apk_armeabi-v7a": "https://gh-proxy.org/https://github.com/jn950/VoiceControl/releases/download/v0.4/VoiceControl-v0.4-armeabi-v7a-release.apk",
-  "apk_x86_64": "https://gh-proxy.org/https://github.com/jn950/VoiceControl/releases/download/v0.4/VoiceControl-v0.4-x86_64-release.apk"
+  "changelog": "1. 支持默认导航/音乐/视频应用映射，可实时选择本机已安装应用\n2. 新增系统音量/静音/电话/本地报时/高德沿途搜等语音指令\n3. 优化设置页同体分页、左侧图标与状态实时反馈，新增检查更新与多线路切换",
+  "apk_arm64-v8a": "https://github.com/jn950/VoiceControl/releases/download/VoiceControl/VoiceControl-v0.4-arm64-v8a-release.apk",
+  "apk_armeabi-v7a": "https://github.com/jn950/VoiceControl/releases/download/VoiceControl/VoiceControl-v0.4-armeabi-v7a-release.apk",
+  "apk_x86_64": "https://github.com/jn950/VoiceControl/releases/download/VoiceControl/VoiceControl-v0.4-x86_64-release.apk"
 }
